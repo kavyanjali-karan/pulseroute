@@ -6,3 +6,6 @@ dist/
 .env
 dynamodb_local/
 *.db
+dev-dist/
+*.zip
+*.log
